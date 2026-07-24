@@ -1,0 +1,112 @@
+{
+  "syllabus": [
+    {
+      "day": "01",
+      "title": "Introduction to Renewable Energy & Solar PV Sector",
+      "description": "Introduction and overview of renewable energy; global renewable energy scenario; Bangladesh renewable energy context; introduction to solar PV systems; global and Bangladesh-specific solar PV trends."
+    },
+    {
+      "day": "02",
+      "title": "Solar PV Technologies & System Types",
+      "description": "Solar PV technologies; grid-tied, hybrid and distributed solar systems; application areas; comparison of on-grid, off-grid and hybrid systems."
+    },
+    {
+      "day": "03",
+      "title": "Datasheet Analysis: Solar Panels & Inverters",
+      "description": "Panel and inverter datasheet analysis for off-grid, on-grid and hybrid systems; Watt, Voc, Vmp, Isc, Imp, efficiency, temperature coefficient, warranty; MPPT range, DC input, AC output, protection, communication and system compatibility."
+    },
+    {
+      "day": "04",
+      "title": "PVsyst Software Fundamentals",
+      "description": "Introduction to PVsyst; interface overview; project creation workflow; site/location setup; meteo data selection; system type selection; orientation, tilt, azimuth and component database understanding."
+    },
+    {
+      "day": "05",
+      "title": "PVsyst Simulation Workflow & Analysis (100 MW Project Report)",
+      "description": "Module and inverter selection in PVsyst; string configuration; basic shading; energy yield estimation; loss diagram; performance ratio; simulation result analysis and report generation."
+    },
+    {
+      "day": "06",
+      "title": "Off-Grid & Hybrid System Sizing",
+      "description": "Load analysis; daily energy calculation; solar array, battery, inverter and charge controller/MPPT sizing; autonomy days and backup requirement; practical off-grid and hybrid design considerations."
+    },
+    {
+      "day": "07",
+      "title": "Off-Grid & Hybrid Detailed Project Completion Session",
+      "description": "Complete off-grid and hybrid project details; finalized load calculation; panel, inverter, MPPT/charge controller and battery sizing; cable and protection device selection; single-line concept; final BOQ and project completion discussion."
+    },
+    {
+      "day": "08",
+      "title": "PVsyst & Hybrid Real Project Practice",
+      "description": "Hands-on PVsyst practice for hybrid project design; component selection; string configuration; load and storage design considerations; simulation practice; result analysis; report preparation and project review."
+    },
+    {
+      "day": "09",
+      "title": "Introduction to SketchUp & Basic 3D Building Design",
+      "description": "SketchUp interface; basic drawing and editing tools; measurement and unit setup; geo-location setup; simple building layout; rooftop structure creation; basic 3D modeling; model view and navigation practice."
+    },
+    {
+      "day": "10",
+      "title": "Real Solar PV Project Design Using Skelion Plugin",
+      "description": "Skelion plugin; solar panel layout design; module placement on rooftop; tilt and orientation setup; row spacing; shading consideration; project location and sun path analysis; array design; energy layout preparation and final model review."
+    },
+    {
+      "day": "11",
+      "title": "Solar PV Standards, Safety & Environmental Impact",
+      "description": "Modules, inverters, mounting, cables, protection devices, batteries and charge controllers; equipment standards, quality and safety; grid connection requirements; voltage/frequency limits and synchronization; basic electrical design; risk management; Bangladesh solar PV policy; net metering; socio-environmental sustainability."
+    },
+    {
+      "day": "12",
+      "title": "Solar PV Testing, Commissioning, O&M, Monitoring, Site Visit & Practical Exposure",
+      "description": "Testing and commissioning; insulation testing; polarity checking; inverter configuration; performance evaluation; O&M; monitoring systems; troubleshooting common faults; rooftop or utility-scale site visit; component observation; safety briefing; layout review and practical exposure to real project installation and operation."
+    },
+    {
+      "day": "13",
+      "title": "EV Charger Technology & System Study",
+      "description": "Introduction to EV charging systems; AC and DC charger overview; EV charger types and ratings; charging connectors; communication and protection systems; EV charging load calculation; compatibility with EV models; safety standards and site requirements."
+    },
+    {
+      "day": "14",
+      "title": "EV Charger Installation, Testing & Commissioning",
+      "description": "EV charger installation procedure; cable sizing; protection device selection; earthing requirement; mounting and wiring; charger configuration; testing and commissioning; troubleshooting; integration with solar PV and battery storage; final project presentation."
+    }
+  ],
+  "specifications": [
+    {
+      "label": "DURATION",
+      "value": "14 days — weekday intensive or weekend batches"
+    },
+    {
+      "label": "BATCH SIZE",
+      "value": "20–30 participants for personalized training"
+    },
+    {
+      "label": "ELIGIBILITY",
+      "value": "SSC/HSC minimum; BSc/Diploma preferred; working pros welcome"
+    },
+    {
+      "label": "LANGUAGE",
+      "value": "Bengali, with English technical terminology"
+    },
+    {
+      "label": "CERTIFICATION",
+      "value": "Vendor-certified by LESSO Solar, BYD & GESL"
+    },
+    {
+      "label": "CAREER SUPPORT",
+      "value": "Placement via Skill.Jobs network (10K+ employers)"
+    },
+    {
+      "label": "SITE VISIT",
+      "value": "Day 12 industrial visit — transport arranged"
+    },
+    {
+      "label": "FINAL PROJECT",
+      "value": "Day 14 EV charger installation & presentation"
+    },
+    {
+      "label": "EQUIPMENT",
+      "value": "All tools, materials & PVsyst access — no cost to students"
+    }
+  ]
+}
