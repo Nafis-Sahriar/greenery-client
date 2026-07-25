@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getFutureCourses } from "@/lib/api/ServerFetch";
+export const dynamic = 'force-dynamic';
 
 export const metadata = {
   title: "Future Courses 2026-2030 | GSIT",

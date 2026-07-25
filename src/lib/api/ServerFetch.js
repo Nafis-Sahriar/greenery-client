@@ -11,18 +11,14 @@ const DRF_BASE_URL = process.env.NEXT_PUBLIC_DRF_API_URL;
 
 // 1. Curriculum
 export async function getCurriculum(featuredOnly = false) {
-  // Mock data
   if (!DRF_BASE_URL) {
-    if (featuredOnly) {
-      return mockCurriculum.filter((item) => item.is_featured).slice(0, 4);
-    }
-
-    return mockCurriculum;
+    return featuredOnly
+      ? mockCurriculum.filter((item) => item.is_featured).slice(0, 4)
+      : mockCurriculum;
   }
 
-  // Backend
   const res = await fetch(`${DRF_BASE_URL}/api/curriculum/`, {
-    next: { revalidate: 3600 },
+    cache: "no-store",
   });
 
   if (!res.ok) {
@@ -31,29 +27,21 @@ export async function getCurriculum(featuredOnly = false) {
 
   const data = await res.json();
 
-  if (featuredOnly) {
-    return data.results.filter((item) => item.is_featured).slice(0, 4);
-  }
-
-  return data.results;
+  return featuredOnly
+    ? data.results.filter((item) => item.is_featured).slice(0, 4)
+    : data.results;
 }
 
 // 2. Future Courses
 export async function getFutureCourses(tierSlug = null) {
   if (!DRF_BASE_URL) {
-    if (tierSlug) {
-      return mockFutureCourses.filter((course) => course.tier === tierSlug);
-    }
-
-    return mockFutureCourses;
+    return tierSlug
+      ? mockFutureCourses.filter((course) => course.tier === tierSlug)
+      : mockFutureCourses;
   }
 
-  const endpoint = tierSlug
-    ? `${DRF_BASE_URL}/api/future-courses/?tier=${tierSlug}`
-    : `${DRF_BASE_URL}/api/future-courses/`;
-
-  const res = await fetch(endpoint, {
-    next: { revalidate: 3600 },
+  const res = await fetch(`${DRF_BASE_URL}/api/future-courses/`, {
+    cache: "no-store",
   });
 
   if (!res.ok) {
@@ -61,7 +49,10 @@ export async function getFutureCourses(tierSlug = null) {
   }
 
   const data = await res.json();
-  return data.results;
+
+  return tierSlug
+    ? data.results.filter((course) => course.tier === tierSlug)
+    : data.results;
 }
 
 // 3. Global Partners
@@ -71,7 +62,7 @@ export async function getGlobalPartners() {
   }
 
   const res = await fetch(`${DRF_BASE_URL}/api/partners/`, {
-    next: { revalidate: 3600 },
+    cache: "no-store",
   });
 
   if (!res.ok) {
@@ -89,7 +80,7 @@ export async function getTestimonials() {
   }
 
   const res = await fetch(`${DRF_BASE_URL}/api/testimonials/`, {
-    next: { revalidate: 3600 },
+    cache: "no-store",
   });
 
   if (!res.ok) {
@@ -107,7 +98,7 @@ export async function getFAQs() {
   }
 
   const res = await fetch(`${DRF_BASE_URL}/api/faqs/`, {
-    next: { revalidate: 3600 },
+    cache: "no-store",
   });
 
   if (!res.ok) {
@@ -125,7 +116,7 @@ export async function getGSITProgress() {
   }
 
   const res = await fetch(`${DRF_BASE_URL}/api/progress/`, {
-    next: { revalidate: 3600 },
+    cache: "no-store",
   });
 
   if (!res.ok) {
@@ -143,7 +134,7 @@ export async function getGalleryImages() {
   }
 
   const res = await fetch(`${DRF_BASE_URL}/api/gallery/`, {
-    next: { revalidate: 86400 },
+    cache: "no-store",
   });
 
   if (!res.ok) {
@@ -154,20 +145,7 @@ export async function getGalleryImages() {
   return data.results;
 }
 
-// 8. Flagship Program Details
+// 8. Flagship Program (Mock Only)
 export async function getFlagshipProgram() {
-  if (!DRF_BASE_URL) {
-    return mockFlagship;
-  }
-
-  const res = await fetch(`${DRF_BASE_URL}/api/flagship-program/`, {
-    next: { revalidate: 3600 },
-  });
-
-  if (!res.ok) {
-    throw new Error("Failed to fetch flagship program details.");
-  }
-
-  const data = await res.json();
-  return data.results; 
+  return mockFlagship;
 }

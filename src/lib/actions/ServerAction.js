@@ -23,8 +23,8 @@ export async function submitUserQuery(prevState, formData) {
   // Mock mode
   if (!DRF_BASE_URL) {
     return {
-      success: true,
-      message: "Mock submission successful! Your query has been received.",
+      success: false,
+      message: "Sorry, We could not send your message, there is something wrong with the server. Please try again later.",
     };
   }
 

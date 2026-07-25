@@ -2,6 +2,7 @@ import Link from "next/link";
 import { FiAlertCircle, FiQuote } from "react-icons/fi";
 import { getTestimonials } from "@/lib/api/ServerFetch";
 import { FaQuoteLeft, FaQuoteRight } from "react-icons/fa";
+export const dynamic = 'force-dynamic';
 
 export const metadata = {
   title: "Testimonials | GSIT",
@@ -26,14 +27,14 @@ export default async function TestimonialsPage() {
         
         
         <div className="max-w-3xl mb-12 sm:mb-16">
-          <span className="mb-4 sm:mb-6 inline-flex items-center gap-2 rounded-full border border-emerald-200/70 bg-gradient-to-r from-emerald-50 to-cyan-50 px-4 py-1.5 text-[10px] font-bold uppercase tracking-[0.25em] text-emerald-700 shadow-sm">
-            <span className="h-2 w-2 rounded-full bg-gradient-to-r from-emerald-500 to-cyan-500" />
+          <span className="mb-4 sm:mb-6 inline-flex items-center gap-2 rounded-full border border-emerald-200/70 bg-linear-to-r from-emerald-50 to-cyan-50 px-4 py-1.5 text-[10px] font-bold uppercase tracking-[0.25em] text-emerald-700 shadow-sm">
+            <span className="h-2 w-2 rounded-full bg-linear-to-r from-emerald-500 to-cyan-500" />
             Testimonials
           </span>
 
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold text-gray-900 leading-[1.15] tracking-tight mb-4 sm:mb-6">
             Voices from{" "}
-            <span className="bg-gradient-to-r from-emerald-600 via-teal-500 to-cyan-500 bg-clip-text text-transparent">
+            <span className="bg-linear-to-r from-emerald-600 via-teal-500 to-cyan-500 bg-clip-text text-transparent">
               the inaugural batch.
             </span>
           </h1>
@@ -98,7 +99,7 @@ export default async function TestimonialsPage() {
                   </div>
 
                  
-                  <div className="w-full h-px bg-gradient-to-r from-gray-100 via-gray-100 to-transparent mb-6" />
+                  <div className="w-full h-px bg-linear-to-r from-gray-100 via-gray-100 to-transparent mb-6" />
 
                
                   <p className="text-sm sm:text-base text-gray-700 leading-relaxed font-normal italic">

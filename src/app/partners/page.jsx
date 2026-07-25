@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { FiAlertCircle } from "react-icons/fi";
 import { getGlobalPartners } from "@/lib/api/ServerFetch";
+export const dynamic = 'force-dynamic';
 
 export const metadata = {
   title: "Industry Partners | GSIT",

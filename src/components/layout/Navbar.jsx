@@ -58,8 +58,8 @@ export default function Navbar() {
                <Link href="/about/administration" className="block px-3 py-2 rounded-lg text-sm text-gray-600 hover:bg-gray-50 hover:text-green-600 transition-colors">Administration</Link>
                 <Link href="/about/origin-story" className="block px-3 py-2 rounded-lg text-sm text-gray-600 hover:bg-gray-50 hover:text-green-600 transition-colors">Origin Story</Link>
                 {/* <Link href="/about/mission-vision" className="block px-3 py-2 rounded-lg text-sm text-gray-600 hover:bg-gray-50 hover:text-green-600 transition-colors">Mission & Vision</Link> */}
-                {/* <Link href="/about/progress" className="block px-3 py-2 rounded-lg text-sm text-gray-600 hover:bg-gray-50 hover:text-green-600 transition-colors">Progress</Link> */}
-                {/* <Link href="/about/photo-gallery" className="block px-3 py-2 rounded-lg text-sm text-gray-600 hover:bg-gray-50 hover:text-green-600 transition-colors">Photo Gallery</Link> */}
+                <Link href="/about/progress" className="block px-3 py-2 rounded-lg text-sm text-gray-600 hover:bg-gray-50 hover:text-green-600 transition-colors">Events & Milestones</Link>
+                <Link href="/about/photo-gallery" className="block px-3 py-2 rounded-lg text-sm text-gray-600 hover:bg-gray-50 hover:text-green-600 transition-colors">Photo Gallery</Link>
               </div>
             </div>
 
@@ -139,8 +139,8 @@ export default function Navbar() {
                     <Link href="/about/administration" onClick={closeMenu} className="block px-3 py-2 rounded-lg text-sm text-gray-500 hover:bg-white hover:text-green-600 transition-colors">Administration</Link>
                   <Link href="/about/origin-story" onClick={closeMenu} className="block px-3 py-2 rounded-lg text-sm text-gray-500 hover:bg-white hover:text-green-600 transition-colors">Origin Story</Link>
                   {/* <Link href="/about/mission-vision" onClick={closeMenu} className="block px-3 py-2 rounded-lg text-sm text-gray-500 hover:bg-white hover:text-green-600 transition-colors">Mission & Vision</Link> */}
-                  {/* <Link href="/about/progress" onClick={closeMenu} className="block px-3 py-2 rounded-lg text-sm text-gray-500 hover:bg-white hover:text-green-600 transition-colors">Progress</Link> */}
-                  {/* <Link href="/about/photo-gallery" onClick={closeMenu} className="block px-3 py-2 rounded-lg text-sm text-gray-500 hover:bg-white hover:text-green-600 transition-colors">Photo Gallery</Link> */}
+                  <Link href="/about/progress" onClick={closeMenu} className="block px-3 py-2 rounded-lg text-sm text-gray-500 hover:bg-white hover:text-green-600 transition-colors">Progress</Link>
+                  <Link href="/about/photo-gallery" onClick={closeMenu} className="block px-3 py-2 rounded-lg text-sm text-gray-500 hover:bg-white hover:text-green-600 transition-colors">Photo Gallery</Link>
                 </div>
               )}
             </div>

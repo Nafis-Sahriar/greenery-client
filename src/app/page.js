@@ -5,6 +5,7 @@ import FlagshipTeaser from "@/components/homepage/FlagshipTeaser";
 import Foreword from "@/components/homepage/Foreword";
 import OriginStoryShort from "@/components/homepage/OriginStoryShort";
 import Image from "next/image";
+export const dynamic = 'force-dynamic';
 
 export default function Home() {
   return (

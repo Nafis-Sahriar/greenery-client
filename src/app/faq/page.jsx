@@ -3,6 +3,8 @@ import { getFAQs } from "@/lib/api/ServerFetch";
 import FaqDropdowns from "@/components/faq/FaqDropdowns";
 import FaqContactForm from "@/components/faq/FaqContactForm";
 
+export const dynamic = 'force-dynamic';
+
 export const metadata = {
   title: "FAQ | GSIT",
   description: "Everything you need to know before enrolling in Greenery Institute.",

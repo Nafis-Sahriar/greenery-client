@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { getFutureCourses } from "@/lib/api/ServerFetch";
 
+export const dynamic = 'force-dynamic';
+
 export const metadata = {
   title: "Short Certifications | Future Courses | GSIT",
   description: "Tier 1: Intensive, practical certifications in specialized green energy domains.",

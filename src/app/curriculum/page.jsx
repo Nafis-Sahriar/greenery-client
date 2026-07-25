@@ -1,6 +1,7 @@
 import { getCurriculum } from "@/lib/api/ServerFetch";
 import Link from "next/link";
 import CurriculumList from "./CurriculumList";
+export const dynamic = 'force-dynamic';
 
 export const metadata = {
   title: "Curriculum | GSIT",

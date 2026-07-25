@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getCurriculum } from "@/lib/api/ServerFetch";
 
+
 export default async function FeaturedCurriculum() {
   let featuredModules = [];
   let hasError = false;
